@@ -1,0 +1,99 @@
+
+body {
+    background-image: url(ineed.jpg);
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    color: #334752;
+}
+
+header {
+    background-color: #DCEAF0;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #397A9B;
+}
+
+h2 {
+    color: #397A9B;
+    text-align: center;
+}
+
+h3 {
+    color: #6F9FB5;
+}
+
+p {
+    color: #334752;
+    line-height: 1.6;
+}
+
+a {
+    color: #24566F;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #6F9FB5;
+    text-decoration: underline;
+}
+
+.receita {
+    background-color: #F4F9F3;
+    padding: 20px;
+    margin: 20px 5px;
+    border-radius: 10px;
+}
+
+.receita li {
+    color: #334752;
+    padding: 5px;
+    line-height: 1.5;
+}
+
+.tracinho {
+    border: 1px solid #397A9B;
+    margin: 25px 0;
+}
+
+.galeria {
+    text-align: center;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px;
+}
+
+.fotos img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #DCEAF0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    padding: 20px;
+    background-color: #334752;
+    text-align: center;
+    border-radius: 8px;
+}
+
+footer p {
+    color: #F4F9F3;
+}

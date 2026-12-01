@@ -1,0 +1,141 @@
+
+body {
+    background-image: url(ineed.jpg);
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    color: #334752;
+}
+
+header {
+    padding: 25px;
+    background-color: #DCEAF0;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #397A9B;
+}
+
+h2 {
+    color: #397A9B;
+    text-align: center;
+}
+
+h3 {
+    color: #6F9FB5;
+    text-align: center;
+}
+
+p {
+    color: #334752;
+    line-height: 1.6;
+}
+
+a {
+    color: #24566F;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #6F9FB5;
+    text-decoration: underline;
+}
+
+#filmes, #personagens, #minha-casa {
+    margin: 25px 5px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px;
+    gap: 25px;
+}
+
+.card {
+    width: 280px;
+    padding: 20px;
+    background-color: #F4F9F3;
+    border: 2px solid #5094A0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card p {
+    text-align: justify;
+}
+
+.card img {
+    width: 240px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #DCEAF0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.card img.extra {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    border: none;
+}
+
+.personagem {
+    padding: 25px;
+    background-color: #F4F9F3;
+    text-align: center;
+    color: #397A9B;
+    border-radius: 10px;
+}
+
+.personagem img {
+    width: 180px;
+    height: auto;
+}
+
+.sonserina {
+    padding: 25px;
+    background-color: #F4F9F3;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.sonserina img {
+    width: 180px;
+    height: auto;
+    transition: 0.3s;
+}
+
+.sonserina img:hover {
+    transform: scale(1.05);
+}
+
+.sonserina p {
+    text-align: center;
+}
+
+.tracinho {
+    border: 1px solid #397A9B;
+    margin: 25px 0;
+}
+
+footer {
+    padding: 20px;
+    background-color: #334752;
+    text-align: center;
+    border-radius: 8px;
+}
+
+footer p {
+    color: #F4F9F3;
+}

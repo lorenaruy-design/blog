@@ -1,0 +1,79 @@
+
+body {
+    background-image: url(ineed.jpg);
+    background-repeat: repeat;
+    background-position: center top;
+    background-size: 100% auto;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+    color: #334752;
+}
+
+header {
+    background-color: #DCEAF0;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #397A9B;
+}
+
+h2 {
+    color: #397A9B;
+    text-align: center;
+}
+
+h3 {
+    color: #6F9FB5;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+a {
+    color: #24566F;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #6F9FB5;
+    text-decoration: underline;
+}
+
+.dedicatoria {
+    background-color: #F4F9F3;
+    padding: 30px;
+    margin: 25px 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.dedicatoria p {
+    color: #334752;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 20px;
+}
+
+.italico {
+    color: #397A9B;
+}
+
+audio {
+    margin: 20px;
+}
+
+.rodape {
+    padding: 20px;
+    background-color: #334752;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.rodape p {
+    color: #F4F9F3;
+}
